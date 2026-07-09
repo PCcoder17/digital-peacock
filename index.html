@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Peacock — Performance Marketing Agency</title>
+  <meta name="description" content="Digital Peacock — India's most human performance marketing agency. ROI-driven Google Ads &amp; Meta Ads campaigns. Call +91 92050 86189."/>
+
+  <!-- Google Fonts: Kalam (headings) + Patrick Hand (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet"/>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       NAV
+  ══════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Digital Peacock Home">
+        <span class="logo-bird" aria-hidden="true">🦚</span>
+        <span class="logo-text">Digital Peacock</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#results"  class="nav-link">Results</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+      <a href="tel:+919205086189" class="btn btn-accent nav-cta" id="nav-call-btn">
+        📞 Call Us
+      </a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#results"  class="nav-link">Results</a>
+      <a href="#about"    class="nav-link">About</a>
+      <a href="#contact"  class="nav-link">Contact</a>
+      <a href="tel:+919205086189" class="btn btn-accent" style="margin-top:12px;display:inline-block">📞 Call Us</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+
+    <!-- Decorative tape strips -->
+    <div class="tape tape-1" aria-hidden="true"></div>
+    <div class="tape tape-2" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="sticky-label" aria-hidden="true">✨ New Delhi's #1 Agency</div>
+        <h1 class="hero-heading" id="hero-heading">
+          We grow<br>
+          your brand<br>
+          <span class="hero-accent">like <em>crazy.</em></span>
+          <span class="hero-bang" aria-hidden="true">!</span>
+        </h1>
+        <p class="hero-sub">
+          Performance marketing that actually performs. Google Ads &amp; Meta Ads — we handle it all so you can focus on what you love.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#contact" class="btn btn-accent btn-lg" id="hero-audit-btn">🚀 Get Free Audit</a>
+          <a href="#results"  class="btn btn-secondary btn-lg" id="hero-results-btn">📊 See Results</a>
+        </div>
+        <!-- Hand-drawn arrow annotation -->
+        <div class="arrow-annotation" aria-hidden="true">
+          <svg width="90" height="60" viewBox="0 0 90 60" fill="none">
+            <path d="M10 10 Q30 5 50 25 Q65 40 80 50" stroke="#ff4d4d" stroke-width="2.5" stroke-dasharray="5 3" stroke-linecap="round" fill="none"/>
+            <path d="M73 44 L80 50 L72 54" stroke="#ff4d4d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <span class="annotation-text">start here!</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card tilt-pos">
+          <div class="tack tack-red" aria-hidden="true"></div>
+          <div class="hero-peacock" aria-hidden="true">🦚</div>
+          <p class="hero-card-tagline">Performance Marketing<br>done with ♥</p>
+        </div>
+
+        <!-- Stats post-its -->
+        <div class="postit postit-yellow tilt-neg stat-postit" style="top:10%;right:-10px;">
+          <div class="stat-num">4.2x</div>
+          <div class="stat-lbl">Avg ROAS</div>
+        </div>
+        <div class="postit postit-blue tilt-pos stat-postit" style="bottom:12%;left:-16px;">
+          <div class="stat-num">50+</div>
+          <div class="stat-lbl">Brands</div>
+        </div>
+        <div class="postit postit-pink tilt-neg stat-postit" style="top:55%;right:-14px;">
+          <div class="stat-num">5 yrs</div>
+          <div class="stat-lbl">Experience</div>
+        </div>
+
+        <!-- Bouncing doodle circle -->
+        <div class="doodle-circle bounce" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SQUIGGLY DIVIDER -->
+  <div class="squiggle-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 20 Q60 5 120 20 Q180 35 240 20 Q300 5 360 20 Q420 35 480 20 Q540 5 600 20 Q660 35 720 20 Q780 5 840 20 Q900 35 960 20 Q1020 5 1080 20 Q1140 35 1200 20" stroke="#2d2d2d" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════════ -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="sticky-label">What we do</div>
+        <h2 class="section-heading" id="services-heading">
+          Our Services
+          <svg class="heading-underline" viewBox="0 0 220 12" fill="none"><path d="M2 8 Q55 2 110 8 Q165 14 218 6" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round"/></svg>
+        </h2>
+        <p class="section-sub">Six channels, one team, zero excuses.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="card tilt-neg" id="service-google">
+          <div class="tack tack-red" aria-hidden="true"></div>
+          <div class="card-icon">📈</div>
+          <h3 class="card-title">Google Ads</h3>
+          <p class="card-body">Search, Shopping, Display & YouTube. We squeeze every rupee for max conversions.</p>
+          <ul class="sketch-list" role="list">
+            <li>Keyword research & smart bidding</li>
+            <li>High-converting ad copy</li>
+            <li>Landing page optimisation</li>
+            <li>Weekly reports + calls</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm" id="svc-google-btn">Let's talk →</a>
+        </div>
+
+        <div class="card tilt-pos" id="service-meta">
+          <div class="tack tack-blue" aria-hidden="true"></div>
+          <div class="card-icon">🎯</div>
+          <h3 class="card-title">Meta Ads</h3>
+          <p class="card-body">Facebook &amp; Instagram campaigns that stop thumbs and turn viewers into buyers.</p>
+          <ul class="sketch-list" role="list">
+            <li>Audience research &amp; targeting</li>
+            <li>Creative strategy &amp; design</li>
+            <li>A/B funnel testing</li>
+            <li>Retargeting &amp; lookalikes</li>
+          </ul>
+          <a href="#contact" class="btn btn-sm" id="svc-meta-btn">Let's talk →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SQUIGGLY DIVIDER -->
+  <div class="squiggle-divider squiggle-flip" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
+      <path d="M0 20 Q60 5 120 20 Q180 35 240 20 Q300 5 360 20 Q420 35 480 20 Q540 5 600 20 Q660 35 720 20 Q780 5 840 20 Q900 35 960 20 Q1020 5 1080 20 Q1140 35 1200 20" stroke="#2d2d2d" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       RESULTS
+  ══════════════════════════════════════════════ -->
+  <section class="section results" id="results" aria-labelledby="results-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="sticky-label">proof it works</div>
+        <h2 class="section-heading" id="results-heading">
+          Real Numbers
+          <svg class="heading-underline" viewBox="0 0 180 12" fill="none"><path d="M2 9 Q45 2 90 8 Q135 14 178 5" stroke="#2d5da1" stroke-width="3" stroke-linecap="round"/></svg>
+        </h2>
+        <p class="section-sub">Numbers pulled from real client accounts. No fluff.</p>
+      </div>
+
+      <!-- Big stats row -->
+      <div class="stats-row">
+        <div class="stat-bubble bubble-1">
+          <span class="bubble-num">50+</span>
+          <span class="bubble-lbl">Brands Served</span>
+        </div>
+        <div class="stat-bubble bubble-2">
+          <span class="bubble-num">4.2x</span>
+          <span class="bubble-lbl">Avg ROAS</span>
+        </div>
+        <div class="stat-bubble bubble-3">
+          <span class="bubble-num">₹2.5Cr+</span>
+          <span class="bubble-lbl">Ad Spend Managed</span>
+        </div>
+        <div class="stat-bubble bubble-4">
+          <span class="bubble-num">5 yrs</span>
+          <span class="bubble-lbl">Experience</span>
+        </div>
+      </div>
+
+      <!-- Case study cards -->
+      <div class="cases-grid">
+
+        <div class="case-card tilt-neg">
+          <div class="case-tag">Fashion D2C</div>
+          <div class="case-channel">Meta Ads</div>
+          <div class="case-result">
+            <span class="case-before">ROAS 1.2x</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">ROAS 5.8x</span>
+          </div>
+          <div class="case-growth">+383% 🎉</div>
+        </div>
+
+        <div class="case-card tilt-pos">
+          <div class="case-tag">Healthcare</div>
+          <div class="case-channel">Google Ads</div>
+          <div class="case-result">
+            <span class="case-before">12 leads/mo</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">94 leads/mo</span>
+          </div>
+          <div class="case-growth">+683% 🔥</div>
+        </div>
+
+        <div class="case-card tilt-neg">
+          <div class="case-tag">Real Estate</div>
+          <div class="case-channel">Google Ads</div>
+          <div class="case-result">
+            <span class="case-before">3 leads/mo</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">47 leads/mo</span>
+          </div>
+          <div class="case-growth">+1,467% 🔥</div>
+        </div>
+
+        <div class="case-card tilt-pos">
+          <div class="case-tag">EdTech</div>
+          <div class="case-channel">YouTube + Meta</div>
+          <div class="case-result">
+            <span class="case-before">₹800 CPA</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">₹210 CPA</span>
+          </div>
+          <div class="case-growth">-74% CPA 💸</div>
+        </div>
+
+        <div class="case-card tilt-pos">
+          <div class="case-tag">Restaurant Chain</div>
+          <div class="case-channel">Meta Ads</div>
+          <div class="case-result">
+            <span class="case-before">12 walk-ins/day</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">80 walk-ins/day</span>
+          </div>
+          <div class="case-growth">+567% 🚀</div>
+        </div>
+
+        <div class="case-card tilt-pos">
+          <div class="case-tag">SaaS Product</div>
+          <div class="case-channel">Email + Ads</div>
+          <div class="case-result">
+            <span class="case-before">2% conversion</span>
+            <span class="case-arrow">→</span>
+            <span class="case-after">11% conversion</span>
+          </div>
+          <div class="case-growth">+450% 🚀</div>
+        </div>
+
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-row">
+        <div class="speech-bubble tilt-neg">
+          <p>"Digital Peacock tripled our sales in 60 days. Genuinely unreal team."</p>
+          <div class="speech-author">— Rahul M., Delhi</div>
+          <div class="speech-stars">★★★★★</div>
+        </div>
+        <div class="speech-bubble tilt-pos">
+          <p>"Finally an agency that delivers. Our ROAS went from 1.5x to 6x. Incredible."</p>
+          <div class="speech-author">— Arun K., Bangalore</div>
+          <div class="speech-stars">★★★★★</div>
+        </div>
+        <div class="speech-bubble tilt-neg">
+          <p>"Best performance marketing team in India, no contest. Highly recommend."</p>
+          <div class="speech-author">— Sneha R., New Delhi</div>
+          <div class="speech-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SQUIGGLY DIVIDER -->
+  <div class="squiggle-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
+      <path d="M0 20 Q60 5 120 20 Q180 35 240 20 Q300 5 360 20 Q420 35 480 20 Q540 5 600 20 Q660 35 720 20 Q780 5 840 20 Q900 35 960 20 Q1020 5 1080 20 Q1140 35 1200 20" stroke="#2d2d2d" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       WHY US / ABOUT
+  ══════════════════════════════════════════════ -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="sticky-label">why choose us?</div>
+        <h2 class="section-heading" id="about-heading">
+          Why Digital Peacock?
+          <svg class="heading-underline" viewBox="0 0 280 12" fill="none"><path d="M2 8 Q70 2 140 8 Q210 14 278 5" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round"/></svg>
+        </h2>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card tilt-neg">
+          <div class="why-icon">📡</div>
+          <h3>Data-First Approach</h3>
+          <p>Every decision backed by real data. No gut feelings, no guesswork — pure analytics-driven strategy from day one.</p>
+        </div>
+
+        <div class="why-card tilt-pos">
+          <div class="why-icon">⚡</div>
+          <h3>Aggressive Execution</h3>
+          <p>Campaigns live in 48 hours. Weekly optimisations. Monthly growth reviews. We move faster than you expect.</p>
+        </div>
+
+        <div class="why-card tilt-neg">
+          <div class="why-icon">💰</div>
+          <h3>ROI Guaranteed</h3>
+          <p>We're so confident in our work, we offer performance guarantees. If you don't grow, we work for free.</p>
+        </div>
+
+        <div class="why-card tilt-pos">
+          <div class="why-icon">🇮🇳</div>
+          <h3>India-First Strategy</h3>
+          <p>Built for Indian consumers, Indian platforms, Indian buying behaviour. We know this market cold.</p>
+        </div>
+
+        <div class="why-card tilt-neg">
+          <div class="why-icon">🔄</div>
+          <h3>Full Transparency</h3>
+          <p>Live dashboards, weekly calls, zero hidden fees. You always know exactly where every rupee goes.</p>
+        </div>
+
+        <div class="why-card tilt-pos">
+          <div class="why-icon">🏆</div>
+          <h3>Certified Experts</h3>
+          <p>Google Premier Partner. Meta Business Partner. 40+ active certifications across the team.</p>
+        </div>
+
+      </div>
+
+      <!-- Process steps -->
+      <div class="process-wrapper">
+        <div class="sticky-label" style="margin-bottom:24px;">how it works</div>
+        <div class="process-steps">
+
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <div class="card tilt-neg">
+              <div class="tack tack-red" aria-hidden="true"></div>
+              <h3 class="card-title">Free Audit</h3>
+              <p class="card-body">We analyse your accounts, website & competitors. Completely free, 24–48 hours.</p>
+            </div>
+          </div>
+
+          <!-- squiggly connector -->
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 40" fill="none"><path d="M5 20 Q20 5 40 20 Q60 35 75 20" stroke="#2d2d2d" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <div class="card tilt-pos">
+              <div class="tack tack-blue" aria-hidden="true"></div>
+              <h3 class="card-title">Strategy Call</h3>
+              <p class="card-body">60-minute deep dive. Custom growth roadmap with projected ROI.</p>
+            </div>
+          </div>
+
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 40" fill="none"><path d="M5 20 Q20 5 40 20 Q60 35 75 20" stroke="#2d2d2d" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <div class="card tilt-neg">
+              <div class="tape tape-card" aria-hidden="true"></div>
+              <h3 class="card-title">Go Live</h3>
+              <p class="card-body">Campaigns launch within 48 hours. We track, optimise & report every week.</p>
+            </div>
+          </div>
+
+          <div class="step-connector" aria-hidden="true">
+            <svg viewBox="0 0 80 40" fill="none"><path d="M5 20 Q20 5 40 20 Q60 35 75 20" stroke="#2d2d2d" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <div class="card tilt-pos">
+              <div class="tack tack-red" aria-hidden="true"></div>
+              <h3 class="card-title">Scale & Grow</h3>
+              <p class="card-body">Month over month, we scale winners and cut losers. Most clients see 3–5x growth in 90 days.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SQUIGGLY DIVIDER -->
+  <div class="squiggle-divider squiggle-flip" aria-hidden="true">
+    <svg viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none">
+      <path d="M0 20 Q60 5 120 20 Q180 35 240 20 Q300 5 360 20 Q420 35 480 20 Q540 5 600 20 Q660 35 720 20 Q780 5 840 20 Q900 35 960 20 Q1020 5 1080 20 Q1140 35 1200 20" stroke="#2d2d2d" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       CTA BANNER
+  ══════════════════════════════════════════════ -->
+  <section class="cta-banner" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-inner tilt-neg">
+        <div class="tape tape-1" aria-hidden="true"></div>
+        <div class="tape tape-2" aria-hidden="true"></div>
+        <h2 class="cta-heading" id="cta-heading">Ready to grow? 🚀</h2>
+        <p class="cta-sub">Stop burning money on marketing that doesn't work. Get a <strong>FREE performance audit</strong> from India's most human agency.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-accent btn-xl" id="cta-audit-btn">Claim Free Audit!</a>
+          <a href="tel:+919205086189" class="btn btn-secondary btn-xl" id="cta-phone-btn">📞 +91 92050 86189</a>
+        </div>
+        <p class="cta-fine">Limited slots · No commitment · 100% confidential</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════════ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="sticky-label">let's talk!</div>
+        <h2 class="section-heading" id="contact-heading">
+          Get in Touch
+          <svg class="heading-underline" viewBox="0 0 180 12" fill="none"><path d="M2 8 Q45 2 90 8 Q135 14 178 5" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round"/></svg>
+        </h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info panel -->
+        <div class="contact-info card tilt-neg">
+          <div class="tack tack-red" aria-hidden="true"></div>
+          <h3 class="card-title">Find Us ✍️</h3>
+          <div class="info-items">
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <div class="info-label">Phone</div>
+                <a href="tel:+919205086189" class="info-value">+91 92050 86189</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <div class="info-label">Location</div>
+                <span class="info-value">Connaught Place, New Delhi, India</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">⏰</span>
+              <div>
+                <div class="info-label">Hours</div>
+                <span class="info-value">Mon–Sat · 9AM–7PM IST</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span aria-hidden="true">🦚</span>
+            <span class="footer-logo-text">Digital Peacock</span>
+          </div>
+          <p class="footer-tagline">Performance Marketing Agency<br>Connaught Place, New Delhi 🇮🇳</p>
+          <div class="footer-certs">
+            <span class="cert">✅ Google Premier Partner</span>
+            <span class="cert">✅ Meta Business Partner</span>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col-title">Services</div>
+          <ul role="list">
+            <li><a href="#services">Google Ads</a></li>
+            <li><a href="#services">Meta Ads</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <div class="footer-col-title">Company</div>
+          <ul role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#results">Case Studies</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Free Audit</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <div class="footer-col-title">Contact</div>
+          <p>📞<a href="tel:+919205086189">+91 92050 86189</a></p>
+          <p>📍 Connaught Place, New Delhi</p>
+          <a href="#contact" class="btn btn-accent" style="margin-top:16px;display:inline-block" id="footer-audit-btn">Free Audit →</a>
+        </div>
+      </div>
+
+      <div class="footer-squiggle" aria-hidden="true">
+        <svg viewBox="0 0 900 20" preserveAspectRatio="none" fill="none">
+          <path d="M0 10 Q45 2 90 10 Q135 18 180 10 Q225 2 270 10 Q315 18 360 10 Q405 2 450 10 Q495 18 540 10 Q585 2 630 10 Q675 18 720 10 Q765 2 810 10 Q855 18 900 10" stroke="#2d2d2d" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2024 Digital Peacock. All rights reserved ✌️</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
